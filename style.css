@@ -1,0 +1,192 @@
+/* UI/UX VARIABLES & BASE SETUP */
+:root {
+    --bg-dark: #0a1128;
+    --bg-darker: #050a18;
+    --card-bg: #111e3d;
+    --text-orange: #ff6b35;
+    --text-muted: #8fa0c4;
+    --blue-icon: #0077b6;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-dark);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* UTILITIES */
+.text-orange { color: var(--text-orange) !important; }
+.text-light-muted { color: var(--text-muted); }
+.max-w-600 { max-width: 600px; }
+.max-w-800 { max-width: 800px; }
+
+/* NAVBAR */
+.bg-dark-custom { background-color: var(--bg-dark); }
+.bg-darker-custom { background-color: var(--bg-darker); }
+.logo-placeholder {
+    width: 35px;
+    height: 35px;
+    background-color: #0077b6;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    font-size: 14px;
+}
+.logo-placeholder.bg-orange { background-color: var(--text-orange); }
+.btn-lang {
+    border: 1px solid var(--text-muted);
+    color: white;
+    padding: 4px 12px;
+    font-size: 14px;
+}
+.btn-lang:hover {
+    border-color: var(--text-orange);
+    color: var(--text-orange);
+}
+
+/* HERO SECTION */
+.hero-section {
+    background: radial-gradient(circle at top right, rgba(0,119,182,0.15), transparent),
+                radial-gradient(circle at bottom left, rgba(255,107,53,0.1), transparent),
+                var(--bg-darker);
+    min-height: 80vh;
+    padding: 100px 0;
+}
+.text-gradient {
+    background: linear-gradient(45deg, #ffffff, var(--text-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.btn-orange {
+    background-color: var(--text-orange);
+    color: white;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.btn-orange:hover {
+    background-color: #e0531f;
+    color: white;
+    transform: translateY(-2px);
+}
+.btn-outline-light-custom {
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 6px;
+}
+.btn-outline-light-custom:hover {
+    background-color: rgba(255,255,255,0.05);
+    color: white;
+}
+
+/* SECTION TITLES */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(to right, var(--text-orange), transparent);
+    bottom: 0;
+    left: 25%;
+}
+.section-title-left {
+    position: relative;
+    padding-bottom: 5px;
+}
+.section-title-left::after {
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 3px;
+    background: var(--text-orange);
+    bottom: 0;
+    left: 0;
+}
+
+/* CARDS (LAYANAN) */
+.card-custom {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+}
+.bg-blue-icon { background-color: var(--blue-icon); }
+.bg-orange-icon { background-color: var(--text-orange); }
+
+/* BERITA TERBARU CARDS */
+.card-news {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.03);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.news-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* PUBLIKASI CARDS */
+.card-pub {
+    background-color: var(--card-bg);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 8px;
+}
+
+/* FOOTER */
+.footer-custom {
+    background-color: var(--bg-darker);
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+.footer-links li {
+    margin-bottom: 8px;
+}
+.footer-links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: 0.2s;
+}
+.footer-links a:hover {
+    color: var(--text-orange);
+}
+.social-icons a {
+    color: var(--text-muted);
+    margin-right: 15px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+.social-icons a:hover {
+    color: var(--text-orange);
+}
+
+/* RESPONSIVE CONTROL */
+@media (max-width: 768px) {
+    .news-img {
+        height: 150px;
+    }
+}
